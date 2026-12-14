@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://phpdeals.github.io/apporum-flutter-forum-app-source-code-with-admin-panel-php-script/sitemap.xml
